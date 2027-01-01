@@ -44,8 +44,8 @@ class Audit:
         self.containers = self.widgets = self.max_depth = 0
 
     def check_css(self, css, here):
-        if len(css) > 3000:
-            self.errors.append(f"{here}: custom CSS is {len(css)} characters (limit 3000)")
+        if len(css) > 5000:
+            self.errors.append(f"{here}: custom CSS is {len(css)} characters (limit 5000)")
         body = re.sub(r"/\*.*?\*/", "", css, flags=re.S)
         body = re.sub(r"@keyframes[^{]*\{(?:[^{}]*\{[^{}]*\})*\s*\}", "", body)
         outside = [
@@ -142,8 +142,8 @@ def main():
         a.walk(el, 0, "")
     page_css = str(page_settings.get("custom_css", "")).strip()
     if page_css:
-        if len(page_css) > 6000:
-            a.errors.append(f"page settings: custom CSS is {len(page_css)} characters (limit 6000)")
+        if len(page_css) > 10000:
+            a.errors.append(f"page settings: custom CSS is {len(page_css)} characters (limit 10000)")
         if "no-control:" not in page_css and "user-request:" not in page_css:
             a.errors.append("page settings: custom CSS without a 'no-control:' or 'user-request:' comment")
         else:

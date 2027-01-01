@@ -16,6 +16,18 @@ Zero CSS is NOT a goal. Leaving a visible difference because a control is missin
 
 Reply to the user in the user's language.
 
+## Working with other skills
+
+This skill decides HOW a design is built in Elementor. It does not decide WHAT the design looks like.
+- Design, brand, content, SEO, animation and other skills the user calls, and the user's own ideas, keep their full authority over look, layout, effects and copy. Never simplify or drop their ideas to satisfy this skill.
+- Translate their output into Elementor: widget controls first, custom CSS for the rest. Their HTML or CSS is a visual reference, not something to paste into HTML widgets.
+- These rules apply only to Elementor page building in this task. Do not apply them to other work such as code, themes or documents.
+- If another skill truly conflicts with a hard rule here, tell the user both options and ask.
+
+## Creativity
+
+The lean rules limit wasted structure, never visual ambition. When the user gives an idea without an exact design, or asks for something creative, propose distinctive effects in the plan (hover states, motion, layered backgrounds, decorations, shapes) and build the approved ones with controls plus custom CSS. With an exact design, match it and do not add effects unasked.
+
 ## Hard rules
 
 1. Every container must have a reason that no other element can cover (see "Container test").
@@ -133,6 +145,7 @@ Writing CSS is mandatory in each of these cases:
 1. The user asks for CSS, or asks for an effect and says to use code. Do what they asked, even if a control could do it.
 2. A detail in the design has no control in the widget schema.
 3. A control exists but its result still differs from the design.
+4. An approved creative effect, from the user or another skill, goes beyond the controls.
 
 Where to put it:
 - One element: that element's Advanced > Custom CSS, starting each rule with `selector`.
@@ -149,12 +162,12 @@ Do not simplify or drop a complex part of the design. Set all available controls
 3. Scoped custom CSS for whatever 1 and 2 cannot do. REQUIRED, not optional. This includes small gaps: a widget with few controls, inner parts with no control (a list marker, an input, a third-party-looking default), hover details, pseudo-element decorations, `clip-path`, layered gradients, keyframes. Be inventive and match the design fully.
 Write only the missing properties. Never repeat in CSS a value a control already sets.
 
-Start every CSS block with `/* no-control: <reason> */`, or `/* user-request: <what> */` when the user asked. List it in the final report. Without Pro, ask the user once where to put the CSS and use short, uniquely scoped rules there.
+Start every CSS block with `/* no-control: <reason> */` (creative effects too), or `/* user-request: <what> */` when the user asked. List it in the final report. Without Pro, ask the user once where to put the CSS and use short, uniquely scoped rules there.
 
 ## Code limits
 
 - Element CSS: every rule starts with `selector`. Page CSS: every rule targets your prefixed classes or the existing classes the user named.
-- Keep it small (under 3000 characters per element, 6000 for the page). If it grows, you are replacing Elementor controls with CSS: go back.
+- Keep it small (under 5000 characters per element, 10000 for the page). If it grows, check that you are not replacing Elementor controls with CSS.
 - No `!important` unless a theme rule cannot be beaten otherwise.
 - Shortcodes, PHP and JavaScript (reading time, ratings, sticky bars and so on) are custom features, not styling. Check for a native widget first, then ask the user before writing any.
 

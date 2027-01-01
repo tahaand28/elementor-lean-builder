@@ -16,6 +16,7 @@
 - استفاده از Image Box و Icon Box به‌جای کانتینرهای تودرتو
 - نمایش نقشه‌ی ساخت و انتظار برای تأیید شما
 - تنظیم تبلت و موبایل، و پشتیبانی از راست‌چین
+- کنار اسکیل‌های طراحی دیگر کار می‌کند و ایده‌های خلاقانه را با CSS پیاده می‌کند
 - المنتور V4 (اتمی) را هرگز فعال نمی‌کند
 - اسکریپت بررسی خروجی برای پیدا کردن کانتینر و CSS اضافه
 
@@ -58,6 +59,7 @@ A skill for the **Antigravity** agent that builds designs with **Elementor** on 
 - Prefers Image Box and Icon Box over nested containers
 - Shows the build plan and waits for your approval
 - Sets tablet and mobile values, and supports RTL
+- Works alongside other design skills and builds creative ideas with custom CSS
 - Never enables Elementor V4 (atomic)
 - Includes an audit script that finds extra containers and CSS
 
